@@ -1,0 +1,8 @@
+O projeto foi desenvolvido inteiramente por mim, incluindo lógicas, funções, etc. Mas quero deixar claro que utilizei
+Inteligência Artifical como ferramenta auxiliadora, tirando dúvida de código e a usando para corrigir erros e sugerir
+melhorias.
+
+A única coisa feita por IA é a função de selecionar qual conta bancária utilizar. Todo o resto ela foi uma ferramenta
+auxiliadora.
+
+Espero que gostem do projeto :)
